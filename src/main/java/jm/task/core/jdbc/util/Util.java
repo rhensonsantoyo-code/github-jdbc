@@ -7,9 +7,9 @@ import java.sql.SQLException;
 public class Util {
     // Adjust these to your local DB settings
     private static final String URL =
-            "jdbc:mysql://localhost:3306/pp_1_1_4?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
+            "jdbc:mysql://localhost:3306/amit";
     private static final String USER = "root";
-    private static final String PASSWORD = "root";
+    private static final String PASSWORD = "Rhensonboy03!";
     private static final String DRIVER = "com.mysql.cj.jdbc.Driver";
 
     // Centralized connection factory
