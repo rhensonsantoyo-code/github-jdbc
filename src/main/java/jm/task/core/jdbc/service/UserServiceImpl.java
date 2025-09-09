@@ -1,15 +1,13 @@
 package jm.task.core.jdbc.service;
 
 import jm.task.core.jdbc.dao.UserDao;
-import jm.task.core.jdbc.dao.UserDaoJDBCImpl;
+import jm.task.core.jdbc.dao.UserHibernateDaoImpl;
 import jm.task.core.jdbc.model.User;
 
 import java.util.List;
 
 public class UserServiceImpl implements UserService {
-
-    // Service should reuse DAO methods
-    private final UserDao userDao = new UserDaoJDBCImpl();
+    private final UserDao userDao = new UserHibernateDaoImpl();
 
     @Override
     public void createUsersTable() {
@@ -24,7 +22,6 @@ public class UserServiceImpl implements UserService {
     @Override
     public void saveUser(String name, String lastName, byte age) {
         userDao.saveUser(name, lastName, age);
-        System.out.printf("User with name – %s added to the database%n", name);
     }
 
     @Override
